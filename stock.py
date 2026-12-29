@@ -205,6 +205,22 @@ class PalletSerial(ModelSQL, ModelView):
             ('stock.shipment.out.return', 'Shipment Out Return'),
             ('stock.shipment.out', 'Shipment Out')]
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.number:
+            parts.append(self.number)
+        if self.product:
+            parts.append(self.product.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('number', *clause[1:]),
+            ('product.rec_name', *clause[1:]),
+            ]
+
 
 class Move(metaclass=PoolMeta):
     __name__ = 'stock.move'
