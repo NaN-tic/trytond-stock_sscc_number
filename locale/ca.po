@@ -20,11 +20,11 @@ msgstr "Seqüència SSCC"
 
 msgctxt "field:stock.move,pallet_numbers:"
 msgid "Matriculas"
-msgstr "Matricules"
+msgstr "Matrícules"
 
 msgctxt "field:stock.move,pallet_serials_move:"
 msgid "Matriculas"
-msgstr "Matricules"
+msgstr "Matrícules"
 
 msgctxt "field:stock_sscc_number.production.generate_pallet_output.start,lot:"
 msgid "Lot"
@@ -165,3 +165,30 @@ msgstr "SSCC"
 msgctxt "view:stock.configuration:"
 msgid "Sequence"
 msgstr "Seqüència"
+
+msgctxt "field:stock.move,next_pallet_number:"
+msgid "Next Pallet Number"
+msgstr "Següent número de palet"
+
+msgctxt "model:stock.pallet.serial,string:"
+msgid "Stock Pallet Serial"
+msgstr "Número de sèrie del palet"
+
+msgctxt ""
+"model:stock_sscc_number.production.generate_pallet_output.start,string:"
+msgid "Stock Sscc Number Production Generate Pallet Output Start"
+msgstr "Inici de la generació de la sortida de palet"
+
+msgctxt "view:stock.move:"
+msgid "Matriculas"
+msgstr "Matrícules"
+
+msgctxt ""
+"wizard_button:stock_sscc_number.production.generate_pallet_output,start,end:"
+msgid "Cancel"
+msgstr "Cancel·la"
+
+msgctxt ""
+"wizard_button:stock_sscc_number.production.generate_pallet_output,start,generate_:"
+msgid "Generate"
+msgstr "Genera"
